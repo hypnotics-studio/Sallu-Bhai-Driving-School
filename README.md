@@ -2,7 +2,7 @@
 
 ### 🇮🇳 INDIAN ROADS. TRAFFIC. DRIVING. 🏁
 
-**Developed by Abhinaba Choudhary | Hypnotics Studio**
+**Developed by Abhinaba Choudhury | Hypnotics Studio**
 
 An Indian-style arcade traffic racing game inspired by the excitement of Traffic Rider. Experience engaging road gameplay, driving mechanics and an evolving Indian-inspired driving experience.
 
@@ -44,7 +44,7 @@ Explore the project source code:
 
 | Detail | Information |
 |---|---|
-| Developer | Abhinaba Choudhary |
+| Developer | Abhinaba Choudhury |
 | Studio | Hypnotics Studio |
 | Project Type | Browser Game |
 | Genre | Arcade Driving / Traffic Racing |
